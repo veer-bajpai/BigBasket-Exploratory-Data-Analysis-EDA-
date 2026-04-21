@@ -44,10 +44,10 @@ The analysis is structured to answer real business questions a **Category Manage
 ```
 bigbasket-eda/
 │
-├── 📓 Notebooks/
+├── 📓 notebooks/
 │   └── BigBasket_eda.ipynb          # Main analysis notebook (fully documented)
 │
-├── 📊 images/                       # All charts saved here
+├── 📊 output/                       # All charts saved here
 │   ├── top_brands_by_listing.png
 │   ├── category_distribution.png
 │   ├── rating_distribution.png
