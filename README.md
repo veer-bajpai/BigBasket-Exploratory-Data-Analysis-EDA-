@@ -179,8 +179,7 @@ bigbasket-eda/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/bigbasket-eda.git
-cd bigbasket-eda
+https://github.com/veer-bajpai/BigBasket-Exploratory-Data-Analysis-EDA-
 ```
 
 ### 2. Add the Dataset
