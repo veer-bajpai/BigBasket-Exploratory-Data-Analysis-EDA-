@@ -235,5 +235,15 @@ Dataset sourced from [Kaggle](https://www.kaggle.com/datasets/surajjha101/bigbas
 
 ## 🙋 Author
 
+**Veer Bajpai**
+Data Engineer | Data Analyst | Python & SQL
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/veer-bajpai/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat&logo=github)](https://github.com/veer-bajpai)
+
+---
+
+> ⭐ *If you found this project useful or insightful, consider giving it a star — it helps others discover it too.*
+
 Built as a professional data analytics portfolio project.  
 *Feel free to fork, star ⭐, or raise issues for improvements.*
